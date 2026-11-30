@@ -46,8 +46,12 @@ its ink labels. Orange: a backside, labelled no ink everywhere.*
 
 | | letters in a batch | backsides in a batch | the backsides are of |
 |---|---|---|---|
-| **Reader-v3-DR** | 5 | 3 | 3 other patches of the training set |
-| **Reader-v3-DR_SL_5050** | 4 | 4 | those same 4 patches ("same letter", 50/50) |
+| **[Reader-v3-DR](https://huggingface.co/broekzak/reader-v3-DR)** | 5 | 3 | 3 other patches of the training set |
+| **[Reader-v3-DR_SL_5050](https://huggingface.co/broekzak/reader-v3-DR_SL_5050)** | 4 | 4 | those same 4 patches ("same letter", 50/50) |
+
+Both models are on Hugging Face (direct downloads:
+[reader-v3-DR.pth](https://huggingface.co/broekzak/reader-v3-DR/resolve/main/reader-v3-DR.pth),
+[reader-v3-DR_SL_5050.pth](https://huggingface.co/broekzak/reader-v3-DR_SL_5050/resolve/main/reader-v3-DR_SL_5050.pth)).
 
 DR adds backsides as general negatives. DR_SL_5050 is the extreme: the model sees every letter twice in the same
 batch, once to be read and once to be ignored, and the only difference between the two is the depth order.
