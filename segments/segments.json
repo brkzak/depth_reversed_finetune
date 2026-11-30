@@ -1,0 +1,56 @@
+[
+  {
+    "scroll": "PHerc0211",
+    "name": "PHerc0211-crop1711-lines123-manual-20261028-1316-legacyuv20-v9",
+    "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr",
+    "winner": "Priyank Aranke",
+    "source": "https://drive.google.com/drive/folders/1bvKolL_TIE3k5Ixi1qlOiAmofQ6r2ocH",
+    "source_path": "PHerc0211-crop1711-lines123-manual-20261028-1316-legacyuv20-v9_mesh.zip: mesh/normalized-tifxyz/",
+    "note": "The three-row submission surface."
+  },
+  {
+    "scroll": "PHerc0211",
+    "name": "PHerc0211-crop1711-manual-20261026-1237-legacyuv20-v6-line2",
+    "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr",
+    "winner": "Priyank Aranke",
+    "source": "https://drive.google.com/drive/folders/1bvKolL_TIE3k5Ixi1qlOiAmofQ6r2ocH",
+    "source_path": "PHerc0211-crop1711-manual-20261026-1237-legacyuv20-v6-line2_mesh.zip: mesh/normalized-tifxyz/",
+    "note": "The single-row submission surface (line two): the strip cut from its parent mesh, not the parent."
+  },
+  {
+    "scroll": "PHerc0306B",
+    "name": "PHerc0306B_20250521133212_w074own_touchup_V5Rc",
+    "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0306B/volumes/20250521133212-8.640um-1.2m-116keV-masked.zarr",
+    "winner": "Liam Warner and Nicola Bodill",
+    "source": "https://github.com/SirProdigle/pherc0306b-first-letters/tree/7e40c10c231b8ebe4c9ce6dbc92e4f931bee1ab3",
+    "source_path": "submission/mesh/PHerc0306B_20250521133212_w074own_touchup_V5Rc/",
+    "note": "The whole claim mesh; the claim box is grid rows 69:151, cols 109:355."
+  },
+  {
+    "scroll": "PHerc0343",
+    "name": "concat_w047-w048_R5B2_z9500-11000",
+    "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr",
+    "winner": "Erwin Nieuwlaar",
+    "source": "https://github.com/Nieuwlaar/pherc343-first-letters/tree/e8370f1f88a211166056df62ea6fcfffe4a1063e",
+    "source_path": "outputs/concat_w047-w048_R5B2_z9500-11000.tifxyz/",
+    "note": "Windings w047 and w048 joined into one mesh across the spiral seam."
+  },
+  {
+    "scroll": "PHerc0846A",
+    "name": "PRIZESHEET_11_19_flatboi",
+    "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0846A/volumes/20250728152254-9.362um-1.2m-113keV-masked.zarr",
+    "winner": "Jeff Chen and David Chen",
+    "source": "https://github.com/jeff-j-chen/HercUeNet/tree/9831e7930bbe0f8c899aaa130f2bbd9eff795110",
+    "source_path": "utils/tifxyz_0846A.tar.enc: tifxyz/PRIZESHEET_11_19_flatboi/",
+    "note": "The held-out prize sheet, extracted from the repository's passphrase-protected archive with the passphrase in its README."
+  },
+  {
+    "scroll": "PHerc0846B",
+    "name": "PHerc0846B-s20mm-b03-g08-t2-01-grow20261020153902-grow20261021205750",
+    "volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0846B/volumes/20250804142305-9.362um-1.2m-113keV-masked.zarr",
+    "winner": "Brian Koenders",
+    "source": "https://github.com/brkzak/Pherc0846B_submission/tree/daabe53b90654f9aa46e1512bf4bef251fd3975b",
+    "source_path": "input/PHerc0846B-s20mm-b03-g08-t2-01-grow20261020153902-grow20261021205750/",
+    "note": "The submission segment."
+  }
+]

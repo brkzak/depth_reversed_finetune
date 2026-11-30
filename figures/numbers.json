@@ -1,0 +1,80 @@
+{
+ "PHerc0211-crop1711-lines123-manual-20261028-1316-legacyuv20-v9": {
+  "scroll": "PHerc0211",
+  "winner": "Priyank Aranke",
+  "figure": "PHerc0211_1.jpg",
+  "ink_share": {
+   "reader-v3 forward": 0.11532970447431412,
+   "reader-v3 reverse": 0.07251070244890444,
+   "reader-v3-DR forward": 0.0983732277665255,
+   "reader-v3-DR reverse": 0.017165922482047506,
+   "reader-v3-DR_SL_5050 forward": 0.09617865034063708,
+   "reader-v3-DR_SL_5050 reverse": 0.003844135518320751
+  }
+ },
+ "PHerc0211-crop1711-manual-20261026-1237-legacyuv20-v6-line2": {
+  "scroll": "PHerc0211",
+  "winner": "Priyank Aranke",
+  "figure": "PHerc0211_2.jpg",
+  "ink_share": {
+   "reader-v3 forward": 0.12125672243800419,
+   "reader-v3 reverse": 0.0762279653420974,
+   "reader-v3-DR forward": 0.10711906184642964,
+   "reader-v3-DR reverse": 0.019519345682700927,
+   "reader-v3-DR_SL_5050 forward": 0.10608492680011951,
+   "reader-v3-DR_SL_5050 reverse": 0.004229907379743054
+  }
+ },
+ "PHerc0306B_20250521133212_w074own_touchup_V5Rc": {
+  "scroll": "PHerc0306B",
+  "winner": "Liam Warner and Nicola Bodill",
+  "figure": "PHerc0306B_1.jpg",
+  "ink_share": {
+   "reader-v3 forward": 0.041321647323202565,
+   "reader-v3 reverse": 0.021579872292029213,
+   "reader-v3-DR forward": 0.02463331917400896,
+   "reader-v3-DR reverse": 0.002292131983173242,
+   "reader-v3-DR_SL_5050 forward": 0.023239767604379343,
+   "reader-v3-DR_SL_5050 reverse": 0.0012572452349305964
+  }
+ },
+ "concat_w047-w048_R5B2_z9500-11000": {
+  "scroll": "PHerc0343",
+  "winner": "Erwin Nieuwlaar",
+  "figure": "PHerc0343_1.jpg",
+  "ink_share": {
+   "reader-v3 forward": 0.11557565665688267,
+   "reader-v3 reverse": 0.015147136298637766,
+   "reader-v3-DR forward": 0.07540086174456236,
+   "reader-v3-DR reverse": 0.003163430420711974,
+   "reader-v3-DR_SL_5050 forward": 0.0689710807556258,
+   "reader-v3-DR_SL_5050 reverse": 0.00011373899300067736
+  }
+ },
+ "PRIZESHEET_11_19_flatboi": {
+  "scroll": "PHerc0846A",
+  "winner": "Jeff Chen and David Chen",
+  "figure": "PHerc0846A_1.jpg",
+  "ink_share": {
+   "reader-v3 forward": 0.08681790713088229,
+   "reader-v3 reverse": 0.030489785176810013,
+   "reader-v3-DR forward": 0.034791999688097,
+   "reader-v3-DR reverse": 0.00848493118640103,
+   "reader-v3-DR_SL_5050 forward": 0.0058869741510390265,
+   "reader-v3-DR_SL_5050 reverse": 3.996257164021989e-05
+  }
+ },
+ "PHerc0846B-s20mm-b03-g08-t2-01-grow20261020153902-grow20261021205750": {
+  "scroll": "PHerc0846B",
+  "winner": "Brian Koenders",
+  "figure": "PHerc0846B_1.jpg",
+  "ink_share": {
+   "reader-v3 forward": 0.09601274269625946,
+   "reader-v3 reverse": 0.013437877070459615,
+   "reader-v3-DR forward": 0.05609583531390545,
+   "reader-v3-DR reverse": 0.0017315075505502943,
+   "reader-v3-DR_SL_5050 forward": 0.029084472924055724,
+   "reader-v3-DR_SL_5050 reverse": 0.0
+  }
+ }
+}

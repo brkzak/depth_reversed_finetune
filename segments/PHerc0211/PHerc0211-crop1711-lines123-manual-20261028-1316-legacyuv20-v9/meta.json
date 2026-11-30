@@ -1,0 +1,28 @@
+{
+  "bbox": [
+    [
+      2480.487060546875,
+      3214.283935546875,
+      7524.43701171875
+    ],
+    [
+      4305.2880859375,
+      4288.51025390625,
+      9312.359375
+    ]
+  ],
+  "format": "tifxyz",
+  "scale": [
+    0.05,
+    0.05
+  ],
+  "type": "seg",
+  "uuid": "PHerc0211-crop1711-lines123-manual-20261028-1316-legacyuv20-v9",
+  "name": "PHerc0211-crop1711-lines123-manual-20261028-1316-legacyuv20-v9",
+  "voxelsize": 9.362,
+  "source_coordinate_frame": "volume-native-voxels",
+  "source_case_id": "PHerc0211-crop1711-lines123-manual-20261028-1316-legacyuv20-v9",
+  "source_volume": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr",
+  "geometry_contract": "vc3d_legacy_flatboi50_uv20_alignz_v1",
+  "area_cm2": 7.860736572711811
+}
