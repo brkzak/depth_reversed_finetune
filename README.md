@@ -81,10 +81,9 @@ What this shows:
 - **The share of ink is not a measure of legibility.** There are no ink labels for these segments, so the table
   cannot say which model reads best. Look at the images.
 
-Every prediction is shown normalised: stretched between the minimum and the 99.9th percentile of that model's
-forward read on the segment (leaving out pixels without a prediction). A model's forward and reverse panels share
-that range, so an empty reverse read is dark. The percentage in each title is measured on the raw prediction
-(probability at least 0.5).
+The images show the forward reads, each normalised: stretched between its minimum and its 99.9th percentile on
+the segment (leaving out pixels without a prediction). The percentage in each title is measured on the raw
+prediction (probability at least 0.5).
 
 **PHerc0846B** (Brian Koenders)
 ![PHerc0846B](figures/PHerc0846B_1.jpg)

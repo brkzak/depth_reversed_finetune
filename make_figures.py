@@ -3,9 +3,9 @@
     python make_figures.py    # -> figures/batches.png, figures/<scroll>_<n>.jpg, figures/numbers.json
 
 ``batches.png`` illustrates the two finetunes' batches. Per segment there is one comparison image: the CT on the
-surface and the predictions of the three models, layers read forward and in reverse. Every prediction is shown
-normalised as infer.py saves it: stretched between the minimum and the 99.9th percentile of that model's forward
-read on the segment (pixels the model wrote no prediction for, exactly 0, left out).
+surface and the forward predictions of the three models. Every prediction is shown normalised as infer.py saves
+it: stretched between its minimum and its 99.9th percentile on the segment (pixels the model wrote no prediction
+for, exactly 0, left out). The reverse reads are only counted, not shown.
 ``numbers.json`` has, per segment, model and direction, the share of the papyrus predicted as ink (probability >= 0.5
 in the raw prediction).
 """
@@ -64,21 +64,20 @@ def segment_figures() -> dict:
         mask = tifffile.imread(HERE / "work" / scroll / name / "mask.tif") > 0
         ct = np.asarray(Image.open(HERE / "output" / scroll / f"{name}_surface.png"))
         wide = mask.shape[1] > 2 * mask.shape[0]
-        width = 1100 if wide else 520
+        width = 1600 if wide else 800
         panels, shares = {}, {}
         for model in MODELS:
             for direction, suffix in DIRECTIONS.items():
                 raw = tifffile.imread(HERE / "output" / scroll / f"{name}_{model}{suffix}_raw.tif")
                 share = float((raw[mask] >= 128).mean())
                 shares[f"{model} {direction}"] = share
-                normalised = np.asarray(Image.open(HERE / "output" / scroll / f"{name}_{model}{suffix}.png"))
-                panels[model, direction] = panel(normalised, width, f"{model}, {direction}: {share:.2%} ink")
+            normalised = np.asarray(Image.open(HERE / "output" / scroll / f"{name}_{model}.png"))
+            panels[model] = panel(normalised, width, f"{model}: {shares[f'{model} forward']:.2%} ink")
         ct_panel = panel(ct, width, "CT on the surface")
-        if wide:  # strips: one row per model, forward left and reverse right
-            rows = [[ct_panel, None]] + [[panels[model, d] for d in DIRECTIONS] for model in MODELS]
-        else:  # one row per direction, one column per model
-            rows = [[ct_panel if d == "forward" else None] + [panels[model, d] for model in MODELS]
-                    for d in DIRECTIONS]
+        if wide:  # strips, one under the other
+            rows = [[ct_panel]] + [[panels[model]] for model in MODELS]
+        else:  # two by two
+            rows = [[ct_panel, panels[MODELS[0]]], [panels[MODELS[1]], panels[MODELS[2]]]]
         counts[scroll] = counts.get(scroll, 0) + 1
         figure = f"{scroll}_{counts[scroll]}.jpg"
         grid(rows).save(FIGURES / figure, quality=88)
