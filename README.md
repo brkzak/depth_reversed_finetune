@@ -4,13 +4,16 @@ Proof of Concept: finetune an ink model on free "no ink" examples made by using 
 
 The importance of proper no-ink labels is underestimated. Ideally the space between letter-strokes is used for this, but this only works if you are pretty confident about your ink labels. Margins can contain ink too, and on a prize scroll you often can't even locate them without proper segmentation. That leaves us with the reverse of the papyrus.
 
-The reverse is the very same piece of papyrus, seen from the other side. It has similar fibers, glue, contamination, pinholes, carbonisation and deformations as the written side, only without the ink facing the reader. That makes it a good negative: whatever the model still calls ink there is noise. Just make sure to rotate the backsides 90 degrees, otherwise the model learns that vertical fibers mean no-ink.
+The reverse is the very same piece of papyrus, seen from the other side. It has similar fibers, glue, contamination, pinholes, carbonisation and deformations as the written side, only without the ink facing the reader. That makes it a good negative: whatever the model still calls ink there is noise. Just make sure to rotate the backsides 90 degrees, otherwise the model learns that vertical fibers mean no-ink (assuming correct sheet-centering).
 
 Initial experiments show you can tune this concept pretty well, from a slight noise reduction, to practical removal (at the expense of losing faint ink). I use it in basically all my finetunes now.
 
 I introduce this concept with two small finetunes, further explained below. Results on held-out first letter prize segments show noise reduction with minimal loss of letter clarity. An extreme example, where I pushed this concept much further, is also included for illustration.
 
 This approach can be improved by properly snapping the depth reverse to the surface of the verso. For now we (incorrectly) assume the last depth window is also the surface of the reverse. Innaccurate segmentation worsens potential effects of this assumption. It's likely that in certain cases of bad segmentation we for example train out ink of touching neighbours.
+
+**PHerc0343** (Erwin Nieuwlaar)
+![PHerc0343](figures/PHerc0343_1.jpg)
 
 ## The concept
 
