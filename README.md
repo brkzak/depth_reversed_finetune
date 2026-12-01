@@ -4,7 +4,7 @@ Proof of Concept: finetune an ink model on free "no ink" examples made by using 
 
 The importance of proper no-ink labels is underestimated. Ideally the space between letter-strokes is used for this, but this only works if you are pretty confident about your ink labels. Margins can contain ink too, and on a prize scroll you often can't even locate them without proper segmentation. That leaves us with the reverse of the papyrus.
 
-The reverse is the very same piece of papyrus, seen from the other side. It has the same fibers, glue, contamination, pinholes, carbonisation and deformations as the written side, only without the ink facing the reader. That makes it a good negative: whatever the model still calls ink there is noise. Just make sure to rotate the backsides 90 degrees, otherwise the model learns that vertical fibers mean no-ink.
+The reverse is the very same piece of papyrus, seen from the other side. It has similar fibers, glue, contamination, pinholes, carbonisation and deformations as the written side, only without the ink facing the reader. That makes it a good negative: whatever the model still calls ink there is noise. Just make sure to rotate the backsides 90 degrees, otherwise the model learns that vertical fibers mean no-ink.
 
 Initial experiments show you can tune this concept pretty well, from a slight noise reduction, to practical removal (at the expense of losing faint ink). I use it in basically all my finetunes now.
 
