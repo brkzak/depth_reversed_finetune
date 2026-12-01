@@ -10,6 +10,8 @@ Initial experiments show you can tune this concept pretty well, from a slight no
 
 I introduce this concept with two small finetunes, further explained below. Results on held-out first letter prize segments show noise reduction with minimal loss of letter clarity. An extreme example, where I pushed this concept much further, is also included for illustration.
 
+This approach can be improved by properly snapping the depth reverse to the surface of the verso. For now we (incorrectly) assume the last depth window is also the surface of the reverse. Innaccurate segmentation worsens potential effects of this assumption. It's likely that in certain cases of bad segmentation we for example train out ink of touching neighbours.
+
 ## The concept
 
 Ink models such as [reader-v3](https://github.com/DomRusso2/reader-v3) read a *surface volume*: a stack of 17 CT
